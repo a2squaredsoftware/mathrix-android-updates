@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "2.5.2",
+  "versionCode": 28,
+  "versionName": "2.8.0",
   "minimumVersionCode": 5,
-  "releaseTag": "v2.5.2",
-  "releaseNotes": "MATHrix 2.5.2 estrena el identificador Android com.a2software.mathrix y el icono adaptable a los colores elegidos. Comprueba la nueva app antes de retirar la anterior.",
-  "sha256": "c08b06df3fe90df9ad67291524aa74b620b9cd899fe831e79583b060a5dc0747",
-  "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.5.2/mathrix.apk"
+  "releaseTag": "v2.8.0",
+  "releaseNotes": "MATHrix 2.8.0 mejora el acceso a la cuenta, el flujo OAuth Android, el rendimiento offline y la validación de los solucionadores.",
+  "sha256": "bc93d6cc3f689c3abf7a8559e0382d7c816bd8dd870dddd1f7ea2c9104b1cdf4",
+  "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.0/mathrix.apk"
 }
