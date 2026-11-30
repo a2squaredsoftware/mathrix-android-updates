@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.1",
+  "versionCode": 30,
+  "versionName": "2.8.2",
   "minimumVersionCode": 5,
-  "releaseTag": "v2.8.1",
-  "releaseNotes": "Corrige el regreso del inicio de sesión Google en Android y actualiza el icono del launcher.",
-  "sha256": "77FCF0E295B5008452ADF22FC1A5A255C1EE16B4C7F9F169247407C99BF84AA4",
-  "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.1/mathrix.apk"
+  "releaseTag": "v2.8.2",
+  "releaseNotes": "Mejoras menores",
+  "sha256": "2E12F674CED48F6CB13829C920BF8CF6A0E3E05C98EF687F862F61FA708F4DA5",
+  "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.2/mathrix.apk"
 }
