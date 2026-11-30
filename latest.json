@@ -1,9 +1,1 @@
-{
-  "versionCode": 31,
-  "versionName": "2.8.3",
-  "minimumVersionCode": 5,
-  "releaseTag": "v2.8.3",
-  "releaseNotes": "Actualiza los iconos de launcher y notificaciones y automatiza la firma compatible de Android.",
-  "sha256": "63729e679c3feb4f3be6bb79f0798f683eebab4291a27891bcced019c8aa5d47",
-  "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.3/mathrix.apk"
-}
+{"versionCode":32,"versionName":"2.8.4","minimumVersionCode":5,"releaseTag":"v2.8.4","releaseNotes":"El solucionador de limites tiene discrepancias conocidas; comprueba manualmente sus resultados. Avisos de verificacion y politica de privacidad actualizada.","sha256":"876576d91834e442fec864454f6df6c1195b15faae0752247e4059c3ef951d5d","apkUrl":"https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.4/mathrix.apk"}
