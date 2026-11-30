@@ -4,6 +4,6 @@
   "minimumVersionCode": 5,
   "releaseTag": "v2.8.0",
   "releaseNotes": "MATHrix 2.8.0 mejora el acceso a la cuenta, el flujo OAuth Android, el rendimiento offline y la validación de los solucionadores.",
-  "sha256": "bc93d6cc3f689c3abf7a8559e0382d7c816bd8dd870dddd1f7ea2c9104b1cdf4",
+  "sha256": "77FCF0E295B5008452ADF22FC1A5A255C1EE16B4C7F9F169247407C99BF84AA4",
   "apkUrl": "https://github.com/a2squaredsoftware/mathrix-android-updates/releases/download/v2.8.0/mathrix.apk"
 }
